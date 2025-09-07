@@ -22,3 +22,4 @@ ream-api-types-lean.workspace = true
 ream-chain-lean.workspace = true
 ream-consensus-lean.workspace = true
 ream-p2p.workspace = true
+ream-rpc-common.workspace = true
